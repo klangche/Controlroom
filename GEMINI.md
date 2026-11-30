@@ -6,5 +6,5 @@ Selected philosophies are listed in `.controlroom/config.json`.
 
 Skills are plain files in `.claude/skills/<name>/SKILL.md`; the reviewer
 role is `.claude/agents/code-reviewer.md`. When your task is planning,
-building (`ponytail`), TDD, debugging or review, open the matching file
+building (`ponytail`), TDD, debugging, review or a handoff, open the matching file
 and follow it before starting. Review runs in a separate agent instance.

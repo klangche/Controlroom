@@ -8,5 +8,5 @@ per step, target `dev`. Label every issue and pull request on creation
 
 Role files live in `.claude/`: skills under `skills/`, the reviewer
 subagent under `agents/`. When your task is planning, building
-(`ponytail`), TDD, debugging or review, open the matching skill file
+(`ponytail`), TDD, debugging, review or a handoff, open the matching skill file
 and follow it before starting.
